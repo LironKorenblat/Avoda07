@@ -27,12 +27,15 @@ public class MainActivity extends AppCompatActivity {
         btn = findViewById(R.id.btn);
         num = (int)(Math.random()*3-1+1)+1;
         if(num==1) {
+            IV.setImageResource(R.drawable.mazda);
             btn.setText("the number of the image is: " + num);
         }
         else if(num==2){
+            IV.setImageResource(R.drawable.yellowcar);
             btn.setText("the number of the image is: "+num);
         }
         else if(num==3){
+            IV.setImageResource(R.drawable.ferrrari);
             btn.setText("the number of the image is: "+num);
 
         }
