@@ -1,6 +1,9 @@
 package com.example.avoda07;
 
 import android.os.Bundle;
+import android.view.View;
+import android.widget.Button;
+import android.widget.ImageView;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -9,16 +12,29 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
-
+    int num;
+    private Button btn;
+    private ImageView IV;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        EdgeToEdge.enable(this);
         setContentView(R.layout.activity_main);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
-            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
-            return insets;
-        });
+
+    }
+
+    public void clickme(View view) {
+        IV = findViewById(R.id.IV);
+        btn = findViewById(R.id.btn);
+        num = (int)(Math.random()*3-1+1)+1;
+        if(num==1) {
+            btn.setText("the number of the image is: " + num);
+        }
+        else if(num==2){
+            btn.setText("the number of the image is: "+num);
+        }
+        else if(num==3){
+            btn.setText("the number of the image is: "+num);
+
+        }
     }
 }
